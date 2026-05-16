@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App for US</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>Weather App</h1>
+        <p>A US weather application.</p>
+      </header>
+      <main>
+        <section>
+          <form id="weather-form">
+            <div class="input-container">
+              <label for="city">City:</label>
+              <input type="text" id="city" />
+              <label for="state">State:</label>
+              <input type="text" id="state" />
+            </div>
+            <div class="btn-container">
+              <button id="searchBtn">Search</button>
+              <button id="clearBtn">Clear</button>
+            </div>
+          </form>
+        </section>
+        <section>
+          <div class="data-container">
+            <h2>Weather Data</h2>
+            <p id="weather-data">data...</p>
+          </div>
+          <div class="image-container">
+            <img id="weather-img" src="" alt="Weather image" />
+          </div>
+        </section>
+      </main>
+      <footer>For more information visit.</footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
